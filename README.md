@@ -18,6 +18,14 @@ Reads the shared lead database, filters inquiries from the current day that have
 
 ![Daily Lead Follow-up Reminder](Daily%20Lead%20Follow-up%20Reminder.png)
 
+## 3. Webhook Lead Intake & CRM Integration
+
+Receives lead submissions from Jotform through a custom webhook, parses the raw JSON payload, and validates the phone number using the Veriphone REST API. A filter allows only leads with valid phone numbers to reach HubSpot CRM, where the workflow is configured to create a contact with the mapped first name, last name, email and phone number.
+
+**Tools:** Jotform, Make.com Webhooks, JSON Parser, HTTP Requests (GET/POST), Veriphone Phone Validation API, HubSpot CRM API, API key authentication and Filters.
+
+**Workflow:** Jotform → Custom Webhook → Parse JSON → Validate Phone → Filter → Create HubSpot Contact.
+
 ## Skills demonstrated
 
 - Workflow design, data mapping and transformation
