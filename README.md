@@ -26,6 +26,8 @@ Receives lead submissions from Jotform through a custom webhook, parses the raw 
 
 **Workflow:** Jotform → Custom Webhook → Parse JSON → Validate Phone → Filter → Create HubSpot Contact.
 
+![Webhook Lead Intake & CRM Integration](Webhook%20Lead%20Intake%20%26%20HTTP%20API%20Integration.png)
+
 ## Skills demonstrated
 
 - Workflow design, data mapping and transformation
