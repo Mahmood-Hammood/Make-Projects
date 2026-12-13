@@ -25,6 +25,3 @@ Reads the shared lead database, filters inquiries from the current day that have
 - API integrations and automated notifications
 - Execution-log debugging and sample-data testing
 
-## Reference
-
-Learning and portfolio implementations adapted from [Jono Catliff’s Make.com tutorial](https://www.youtube.com/watch?v=MpmpC4C5fZs). Credentials, customer records and private configuration are not included.
